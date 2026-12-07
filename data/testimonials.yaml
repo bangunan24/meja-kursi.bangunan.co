@@ -1,9 +1,10 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Wawan
+    name: Andi
     message: >-
-      Produk meja dan kursi besi dari meja-kursi.bangunan.co berkualitas dan
-      sesuai dengan ekspektasi saya.
+      Saya membeli meja dan kursi besi minimalis dari meja-kursi.bangunan.co
+      untuk cafe saya, dan hasilnya menakjubkan. Bentuknya modern, tahan lama,
+      dan sangat sesuai dengan ekspektasi saya.
     response: >-
       Kami sangat berterima kasih atas kepercayaan Anda. Terima kasih sudah
       memilih produk kami.
@@ -11,43 +12,42 @@ testimonials:
   - avatar: /images/admin/avatar2.png
     name: Diah
     message: >-
-      meja-kursi.bangunan.co sangat membantu saya dalam membuat meja dan kursi
-      besi yang cocok untuk proyek saya. Hasilnya sangat memuaskan dan sesuai
-      dengan rencana saya.
+      Saya senang dengan bantuan meja-kursi.bangunan.co untuk memilih furnitur
+      besi yang tepat.
     response: >-
-      Kami sangat menghargai ulasan Anda. Senang mendengar bahwa Anda puas
-      dengan furnitur dan layanan dari kami.
+      Kami sangat berterima kasih atas ulasan Anda. Senang mendengar bahwa Anda
+      puas dengan produk dan pelayanan dari kami.
     rating: 4
   - avatar: /images/admin/avatar3.png
-    name: Rizal
+    name: Toni
     message: >-
       Saya puas dengan meja dan kursi besi dari meja-kursi.bangunan.co. Produk
-      ini sangat modern dan pengirimannya cepat sekali.
+      ini sangat modern dan pengirimannya tepat sekali.
     response: Kami sangat senang mendengar bahwa Anda puas dengan produk kami.
     rating: 5
   - avatar: /images/admin/avatar4.png
-    name: Hendra
+    name: Ari
     message: >-
       Produk meja dan kursi besi dari meja-kursi.bangunan.co memenuhi
       ekspektasi, dan pengirimannya juga cepat untuk proyek saya.
     response: >-
-      Senang mendengar Anda puas dengan produk kami. Terima kasih atas
-      kepercayaannya!
+      Kami sangat menghargai kepercayaan Anda. Terima kasih sudah memilih produk
+      kami.
     rating: 5
   - avatar: /images/admin/avatar5.png
-    name: Nur
+    name: Ayu
     message: >-
-      Pelayanan meja-kursi.bangunan.co sangat memuaskan. Meja dan kursi besi
-      yang saya beli bermutu dan sesuai dengan rencana saya.
+      Saya terkesan dengan pelayanan dari meja-kursi.bangunan.co. Produk meja
+      dan kursinya modern dan sesuai dengan keinginan saya.
     response: >-
-      Terima kasih! Kami senang dapat membantu Anda melengkapi rumah dengan
-      furnitur besi minimalis terbaik.
+      Kami sangat menghargai ulasan Anda. Terima kasih telah memilih produk
+      kami!
     rating: 4
   - avatar: /images/admin/avatar6.png
-    name: Deni
+    name: Faisal
     message: >-
-      Saya terkesan dengan produk meja dan kursi besi dari
-      meja-kursi.bangunan.co. Furniturnya berkualitas dan pengirimannya cepat.
+      Saya puas dengan produk meja dan kursi besi dari meja-kursi.bangunan.co.
+      Furniturnya berkualitas dan pengirimannya terjamin.
     response: >-
       Terima kasih telah memilih produk kami. Kami senang Anda puas dengan
       hasilnya.
